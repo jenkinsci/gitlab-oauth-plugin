@@ -35,8 +35,8 @@ realm to authenticate Jenkins users via GitLab OAuth.
     via the gitlab4j library.
     - Correct: `https://gitlab.example.com`
     - Incorrect: `https://gitlab.example.com/api/v4` — causes a doubled
-      path (`/api/v4/api/v4/user`), resulting in a 404 error and an
-      infinite OAuth redirect loop during login.
+      path (`/api/v4/api/v4/user`), resulting in a 404 error and a
+      failed login.
 
 In the plugin configuration pages each field has a little question mark icon next to it.
 Click on it for help about the setting.
